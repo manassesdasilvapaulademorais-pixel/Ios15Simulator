@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
+  "versionCode": 3,
   "versionName": "iOS 15.1 (Simulador)",
-  "size": "23,8 MB",
+  "size": "16,7 MB",
   "changelog": "Nova versão com melhorias e atualizações do sistema.",
-  "apkUrl": "https://github.com/manassesdasilvapaulademorais-pixel/Ios15Simulator/releases/download/v2/app-debug.apk",
+  "apkUrl": "https://github.com/manassesdasilvapaulademorais-pixel/Ios15Simulator/releases/download/v3/app-release.apk",
   "availableMajor": ""
 }
