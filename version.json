@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "iOS 15.3 (Simulador)",
+  "versionCode": 4,
+  "versionName": "iOS 15.4 (Simulador)",
   "size": "16,7 MB",
   "changelog": "Nova versão com melhorias e atualizações do sistema.",
-  "apkUrl": "https://github.com/manassesdasilvapaulademorais-pixel/Ios15Simulator/releases/download/v3/app-release.apk",
+  "apkUrl": "https://github.com/manassesdasilvapaulademorais-pixel/Ios15Simulator/releases/download/v4/app-release.apk",
   "availableMajor": ""
 }
